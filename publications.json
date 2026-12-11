@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:36:07.349076+00:00",
+  "updated_at": "2026-12-11T20:47:36.353076+00:00",
   "source": "OpenAlex (author matched by ORCID)",
   "orcid": "0000-0003-2594-2128",
   "works": [
@@ -274,7 +274,7 @@
           "is_self": false
         },
         {
-          "name": "zachary flimon",
+          "name": "Zachary Flimon",
           "is_self": false
         }
       ],
@@ -1790,110 +1790,6 @@
       "year": 2023,
       "venue": "American Journal of Physics",
       "url": "https://doi.org/10.1119/5.0125446"
-    },
-    {
-      "authors": [
-        {
-          "name": "Dominique Bockelée-Morvan",
-          "is_self": false
-        },
-        {
-          "name": "E. Lellouch",
-          "is_self": false
-        },
-        {
-          "name": "Olivier Poch",
-          "is_self": false
-        },
-        {
-          "name": "É. Quirico",
-          "is_self": false
-        },
-        {
-          "name": "Stéphanie M. Cazaux",
-          "is_self": false
-        },
-        {
-          "name": "Imke de Pater",
-          "is_self": false
-        },
-        {
-          "name": "Thierry Fouchet",
-          "is_self": false
-        },
-        {
-          "name": "Patrick M. Fry",
-          "is_self": false
-        },
-        {
-          "name": "Pablo Rodríguez‐Ovalle",
-          "is_self": true
-        },
-        {
-          "name": "F. Tosi",
-          "is_self": false
-        },
-        {
-          "name": "Michael H. Wong",
-          "is_self": false
-        },
-        {
-          "name": "I. Boshuizen",
-          "is_self": false
-        },
-        {
-          "name": "Katherine de Kleer",
-          "is_self": false
-        },
-        {
-          "name": "L. N. Fletcher",
-          "is_self": false
-        },
-        {
-          "name": "L. Meunier",
-          "is_self": false
-        },
-        {
-          "name": "A. Mura",
-          "is_self": false
-        },
-        {
-          "name": "Lorenz Roth",
-          "is_self": false
-        },
-        {
-          "name": "Joachim Saur",
-          "is_self": false
-        },
-        {
-          "name": "Bernard Schmitt",
-          "is_self": false
-        },
-        {
-          "name": "Samantha K. Trumbo",
-          "is_self": false
-        },
-        {
-          "name": "M. E. Brown",
-          "is_self": false
-        },
-        {
-          "name": "James O’Donoghue",
-          "is_self": false
-        },
-        {
-          "name": "G. S. Orton",
-          "is_self": false
-        },
-        {
-          "name": "Mark R. Showalter",
-          "is_self": false
-        }
-      ],
-      "title": "Composition and thermal properties of Ganymede's surface from JWST/NIRSpec and MIRI observations",
-      "year": 2023,
-      "venue": "arXiv",
-      "url": "https://doi.org/10.48550/arxiv.2310.13982"
     },
     {
       "authors": [
