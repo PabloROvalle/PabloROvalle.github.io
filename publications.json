@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:20:24.176577+00:00",
+  "updated_at": "2026-12-17T10:55:26.637912+00:00",
   "source": "OpenAlex (author matched by ORCID)",
   "orcid": "0000-0003-2594-2128",
   "works": [
@@ -1212,7 +1212,7 @@
       ],
       "title": "The Thermal Structure and Composition of Jupiter's Great Red Spot From JWST/MIRI",
       "year": 2024,
-      "venue": "Journal of Geophysical Research Planets",
+      "venue": "Journal of Geophysical Research: Planets",
       "url": "https://doi.org/10.1029/2024je008415"
     },
     {
@@ -1632,7 +1632,7 @@
       ],
       "title": "Temperature and Composition Disturbances in the Southern Auroral Region of Jupiter Revealed by JWST/MIRI",
       "year": 2024,
-      "venue": "Journal of Geophysical Research Planets",
+      "venue": "Journal of Geophysical Research: Planets",
       "url": "https://doi.org/10.1029/2024je008299"
     },
     {
