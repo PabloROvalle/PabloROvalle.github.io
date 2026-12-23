@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:28:29.495619+00:00",
+  "updated_at": "2026-12-23T11:25:16.683310+00:00",
   "source": "OpenAlex (author matched by ORCID)",
   "orcid": "0000-0003-2594-2128",
   "works": [
@@ -178,11 +178,11 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
-          "name": "Philip Marcus",
+          "name": "Philip S. Marcus",
           "is_self": false
         },
         {
@@ -306,7 +306,7 @@
           "is_self": false
         },
         {
-          "name": "R. Moreno",
+          "name": "Raphael Moreno",
           "is_self": false
         },
         {
@@ -350,7 +350,7 @@
           "is_self": false
         },
         {
-          "name": "D. Grassi",
+          "name": "Davide Grassi",
           "is_self": false
         },
         {
@@ -378,7 +378,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -402,7 +402,7 @@
           "is_self": false
         },
         {
-          "name": "F. Tosi",
+          "name": "Federico Tosi",
           "is_self": false
         },
         {
@@ -538,7 +538,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -578,7 +578,7 @@
           "is_self": true
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -702,7 +702,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -734,7 +734,7 @@
     {
       "authors": [
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -902,7 +902,7 @@
           "is_self": false
         },
         {
-          "name": "R. E. Johnson",
+          "name": "Rosie E. Johnson",
           "is_self": false
         },
         {
@@ -922,7 +922,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -978,11 +978,11 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1034,7 +1034,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1122,7 +1122,7 @@
           "is_self": false
         },
         {
-          "name": "F. Tosi",
+          "name": "Federico Tosi",
           "is_self": false
         },
         {
@@ -1162,7 +1162,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1242,7 +1242,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1274,7 +1274,7 @@
           "is_self": true
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1354,7 +1354,7 @@
           "is_self": false
         },
         {
-          "name": "D. Grassi",
+          "name": "Davide Grassi",
           "is_self": false
         },
         {
@@ -1386,7 +1386,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         }
       ],
@@ -1422,7 +1422,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1510,7 +1510,7 @@
           "is_self": false
         },
         {
-          "name": "R. E. Johnson",
+          "name": "Rosie E. Johnson",
           "is_self": false
         },
         {
@@ -1530,7 +1530,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1574,7 +1574,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1602,7 +1602,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1658,7 +1658,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1690,7 +1690,7 @@
           "is_self": true
         },
         {
-          "name": "F. Tosi",
+          "name": "Federico Tosi",
           "is_self": false
         },
         {
@@ -1794,7 +1794,7 @@
     {
       "authors": [
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
@@ -1846,7 +1846,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1922,7 +1922,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1950,7 +1950,7 @@
           "is_self": false
         },
         {
-          "name": "F. Tosi",
+          "name": "Federico Tosi",
           "is_self": false
         }
       ],
@@ -1978,7 +1978,7 @@
           "is_self": false
         },
         {
-          "name": "E. Lellouch",
+          "name": "Emmanuel Lellouch",
           "is_self": false
         },
         {
@@ -1994,7 +1994,7 @@
           "is_self": false
         },
         {
-          "name": "R. Hueso",
+          "name": "Ricardo Hueso",
           "is_self": false
         },
         {
